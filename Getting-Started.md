@@ -2,10 +2,10 @@
 
 ## Install
 
-1. Grab the latest release DMG (macOS, Apple Silicon & Intel).
-   - The README's download link points at the upstream
-     [`Halloweedev/usagepal`](https://github.com/Halloweedev/usagepal/releases/latest)
-     releases page — check the rmems fork's own releases for fork builds.
+1. Grab the latest release DMG (macOS, Apple Silicon & Intel) from the
+   upstream [`Halloweedev/usagepal`](https://github.com/Halloweedev/usagepal/releases/latest)
+   releases page. The rmems fork publishes no releases — all downloads come
+   from upstream.
 2. The app auto-updates after install. For early builds, turn on **Get Beta Updates**
    in Settings — betas then appear in the normal in-app update button.
 

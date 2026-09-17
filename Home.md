@@ -8,7 +8,7 @@ providers can be added without shipping a full app update.
 
 - Source: [rmems/usagepal](https://github.com/rmems/usagepal)
 - License: [MIT](https://github.com/rmems/usagepal/blob/main/LICENSE)
-- Version in `package.json` at time of writing: 0.7.75
+- Version in `package.json` at time of writing: 0.7.77-beta.1
 
 ## Pages
 
